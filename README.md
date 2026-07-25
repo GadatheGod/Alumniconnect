@@ -17,9 +17,7 @@ A Django-based alumni networking platform for connecting graduates, managing eve
 - **Job Board** - Post and browse job opportunities 📦
 - **Real-time Chat** - Direct messaging and group chats via WebSocket 📦
 
-> **Note:** The live demo at https://pcetconnect.pythonanywhere.com/ currently only includes the Alumni Directory, Authentication, and Profile Management features. Events, Job Board, and Real-time Chat are fully coded and ready to use but require additional configuration (Redis, WebSocket setup) to deploy.
-
-## Deployment Status
+ 
 
 | Feature | Status | Notes |
 |---------|--------|-------|
