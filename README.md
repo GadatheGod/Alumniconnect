@@ -2,8 +2,6 @@
 
 A Django-based alumni networking platform for connecting graduates, managing events, sharing job opportunities, and facilitating real-time messaging.
 
-**Live Demo:** [https://pcetconnect.pythonanywhere.com/](https://pcetconnect.pythonanywhere.com/)
-
 ## Features
 
 ### Currently Deployed (Live on Production)
