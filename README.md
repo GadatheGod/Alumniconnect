@@ -1,3 +1,7 @@
+<div align="center">
+<img src="assets/banner.svg" alt="AlumniConnect — an alumni network graph with connections lighting up" width="100%"/>
+</div>
+
 # AlumniConnect
 
 A Django-based alumni networking platform for connecting graduates, managing events, sharing job opportunities, and facilitating real-time messaging.
